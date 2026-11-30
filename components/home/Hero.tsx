@@ -20,8 +20,17 @@ export function Hero({ hero }: { hero: typeof HOME.hero }) {
           ))}
         </div>
 
-        <div className="rise-in relative flex max-w-[560px] flex-col gap-6 pt-20 pb-16 md:absolute md:bottom-[8%] md:left-6 md:p-0 md:pr-6">
-          <h1 className="text-[clamp(36px,11vw,44px)] md:text-[clamp(44px,5vw,76px)] leading-[0.96] font-medium tracking-[-0.04em] whitespace-pre-line">{hero.h1}</h1>
+        <div className="rise-in relative flex max-w-[560px] flex-col md:max-w-[720px] gap-6 pt-20 pb-16 md:absolute md:bottom-[8%] md:left-6 md:p-0 md:pr-6">
+          {/* Pixel lettering; the second line carries the accent. */}
+          <h1 className="font-pixel text-[clamp(30px,9vw,40px)] leading-[1.02] font-normal md:text-[clamp(40px,4.2vw,64px)]">
+            {hero.h1.split("\n").map((line, i) => (
+              <span key={line} className={i > 0 ? "block text-accent" : "block"}>
+                {/* Keeps a space between the lines in the h1's text (titles, snippets, screen readers). */}
+                {i > 0 && " "}
+                {line}
+              </span>
+            ))}
+          </h1>
           <div className="flex flex-wrap items-center gap-4">
             <Button href="/contact" size="lg">
               {hero.cta}
