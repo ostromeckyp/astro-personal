@@ -33,7 +33,7 @@
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --font-pixel: var(--font-geist-pixel), var(--font-geist-mono), ui-monospace, monospace;
 
-  /* Hard button shadows: a dim olive under lime, a dark line under outlined buttons. */
+  /* Hard .elev shadows: a dim olive under lime, a dark line under outlined buttons and cards. */
   --color-btn-shadow: #3a3f22;
   --color-btn-shadow-2: var(--color-ink-700);
 
@@ -170,23 +170,29 @@ html:not([data-splash]) .splash {
     inset: -12px;
   }
 
-  /* Square button on a hard shadow: lifts a pixel on hover, presses into the shadow on click.
-     Variants set --btn-shadow. */
-  .btn-3d {
-    box-shadow: 4px 4px 0 var(--btn-shadow);
+  /* Hard pixel shadow for buttons, cards, chips. Size and color come from --elev and --elev-color;
+     a [--elev:…] utility on the same element overrides these defaults. */
+  .elev {
+    --elev: 4px;
+    --elev-color: var(--color-btn-shadow-2);
+    box-shadow: var(--elev) var(--elev) 0 var(--elev-color);
+  }
+  /* Clickable: lifts a pixel on hover, presses into the shadow on click. A pressed toggle stays down. */
+  .elev-press {
     transition:
       transform 80ms,
       box-shadow 80ms,
       background-color 200ms,
       border-color 200ms;
   }
-  .btn-3d:hover:not(:disabled) {
+  .elev-press:hover:not(:disabled) {
     transform: translate(-1px, -1px);
-    box-shadow: 5px 5px 0 var(--btn-shadow);
+    box-shadow: calc(var(--elev) + 1px) calc(var(--elev) + 1px) 0 var(--elev-color);
   }
-  .btn-3d:active:not(:disabled) {
-    transform: translate(3px, 3px);
-    box-shadow: 1px 1px 0 var(--btn-shadow);
+  .elev-press:active:not(:disabled),
+  .elev-press[aria-pressed="true"] {
+    transform: translate(calc(var(--elev) - 1px), calc(var(--elev) - 1px));
+    box-shadow: 1px 1px 0 var(--elev-color);
   }
 
   /* Site container: 1248 max width, 24 gutter. */

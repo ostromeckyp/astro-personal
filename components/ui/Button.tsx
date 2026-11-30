@@ -25,11 +25,11 @@ export function Button({
   ...rest
 }: ButtonProps) {
   const classes = cn(
-    "btn-3d inline-flex items-center justify-center gap-2.5 border-2 whitespace-nowrap",
+    "elev elev-press inline-flex items-center justify-center gap-2.5 border-2 whitespace-nowrap",
     size === "md" ? "h-12 px-6 text-[15px]" : "h-[52px] px-7 text-base",
     variant === "primary"
-      ? "border-sakura-500 bg-sakura-500 font-semibold text-on-accent [--btn-shadow:var(--color-btn-shadow)] hover:border-sakura-300 hover:bg-sakura-300 disabled:opacity-60"
-      : "border-ink-500 font-medium text-ink-0 [--btn-shadow:var(--color-btn-shadow-2)] hover:border-ink-400",
+      ? "border-sakura-500 bg-sakura-500 font-semibold text-on-accent [--elev-color:var(--color-btn-shadow)] hover:border-sakura-300 hover:bg-sakura-300 disabled:opacity-60"
+      : "border-ink-500 font-medium text-ink-0 hover:border-ink-400",
     className,
   );
   const content = (
