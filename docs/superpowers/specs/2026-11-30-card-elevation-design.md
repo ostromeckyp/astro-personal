@@ -17,7 +17,7 @@ Inspiration: blackweek.ai, taken as an exaggerated reference. Only the elevation
 - No change to button shape, size or look (they keep rendering exactly as today).
 - No change to colors: shadows use the existing `--color-btn-shadow` / `--color-btn-shadow-2` tokens.
 - Nothing else from blackweek: no window title bars, grid background, ticker, terminal logs, dashed borders, extra pixel font.
-- Inputs, FAB action rows, TOC `<details>`, the article "only in English" note (`rounded-input`) stay as they are.
+- FAB action rows, TOC `<details>`, the article "only in English" note (`rounded-input`) stay as they are. The contact form is in scope (below).
 - Round things (`rounded-full`: dots, avatars, theme toggle) stay round.
 
 ## Anti-goals
@@ -56,6 +56,12 @@ Picked A because the point is one system.
 | Boxed static cards: about `CARD`, services page cards and pricing, contact box, talks boxes, blog post end CTA, case-study boxes (`rounded-xl` in use-case pages) | `elev` only, no motion |
 | FAB panel | `elev` only |
 | Photos (home/about portrait, talks photos, blog hero image) | square, no shadow (a photo isn't an object you press) |
+
+**Contact form** (`components/ContactForm.tsx`):
+
+- Topic chips: square (no `rounded-full`), `elev elev-press` with a small shadow (`--elev: 3px`, neutral color). The selected chip stays pressed in: translated into its shadow, shadow 1px, keeping today's fill (`bg-ink-0 text-ink-950`). A toggle that physically stays down.
+- Inputs and textarea: square (no `rounded-input`), no shadow at rest. Focus replaces the soft lime glow ring with a hard 4px offset shadow in `--color-accent-line`; invalid+focus uses `--color-danger-500` the same way. No movement, only the shadow appears.
+- Other `rounded-input` uses (FAB action rows, TOC, the "only in English" note) stay as they are.
 
 **Carousel:** the scroll container clips overflow on both axes, so it gets padding top/right/bottom at least the hover shadow size, with matching negative margin so layout doesn't shift.
 
