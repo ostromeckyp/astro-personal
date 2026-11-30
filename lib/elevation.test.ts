@@ -39,3 +39,13 @@ it("contact form chips and fields are square and elevated", () => {
   expect(src).toMatch(/elev elev-press/);
   expect(src).not.toMatch(/rgba\(204,255,0,0\.18\)/);
 });
+
+it("a pressed toggle stays down under the pointer", () => {
+  // hover (0,3,0) would outrank [aria-pressed] (0,2,0) and lift a just-clicked chip
+  expect(read("app/globals.css")).toMatch(/\.elev-press:hover:not\(:disabled\):not\(\[aria-pressed="true"\]\)/);
+});
+
+it("pressed chips fade their text with the fill", () => {
+  const rule = read("app/globals.css").match(/\.elev-press\s*\{[^}]*\}/)?.[0] ?? "";
+  expect(rule).toMatch(/[\s,]color 200ms/);
+});

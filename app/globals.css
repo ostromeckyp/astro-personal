@@ -182,10 +182,11 @@ html:not([data-splash]) .splash {
     transition:
       transform 80ms,
       box-shadow 80ms,
+      color 200ms,
       background-color 200ms,
       border-color 200ms;
   }
-  .elev-press:hover:not(:disabled) {
+  .elev-press:hover:not(:disabled):not([aria-pressed="true"]) {
     transform: translate(-1px, -1px);
     box-shadow: calc(var(--elev) + 1px) calc(var(--elev) + 1px) 0 var(--elev-color);
   }
