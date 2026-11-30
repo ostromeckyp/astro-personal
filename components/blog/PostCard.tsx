@@ -15,7 +15,7 @@ function Morph({ name, enabled, children }: { name: string; enabled: boolean; ch
 
 function Cover({ post, className, sizes }: { post: PostSummary; className?: string; sizes: string }) {
   return (
-    <div className={cn("relative aspect-[16/10] overflow-hidden border border-ink-600 bg-ink-900", className)}>
+    <div className={cn("relative aspect-[16/10] overflow-hidden border border-ink-600 bg-ink-900 elev elev-follow [--elev:6px]", className)}>
       <Image
         src={post.image}
         alt={post.imageAlt}
@@ -55,7 +55,7 @@ export function PostCard({
         className="reveal group grid grid-cols-1 items-center gap-5 border-b border-ink-700 py-7 text-ink-0 md:grid-cols-[240px_minmax(0,1fr)_auto] md:gap-8"
       >
         <Morph name={`post-image-${post.slug}`} enabled={morph}>
-          <Cover post={post} className="rounded-[10px]" sizes="(min-width: 768px) 240px, 100vw" />
+          <Cover post={post} sizes="(min-width: 768px) 240px, 100vw" />
         </Morph>
         <div className="flex min-w-0 flex-col gap-2">
           <div className={META}>
@@ -77,7 +77,7 @@ export function PostCard({
   return (
     <Link href={href} className="reveal group flex flex-col gap-[18px] text-ink-0">
       <Morph name={`post-image-${post.slug}`} enabled={morph}>
-        <Cover post={post} className="rounded-xl" sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw" />
+        <Cover post={post} sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 100vw" />
       </Morph>
       <div className="flex flex-col gap-2.5">
         <div className={META}>

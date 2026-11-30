@@ -35,8 +35,8 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
               <article
                 id={`service-${s.n}`}
                 className={cn(
-                  "flex w-full scroll-mt-24 flex-col gap-5 rounded-card border bg-ink-900 p-7 md:p-8",
-                  s.featured ? "border-accent-line" : "border-ink-700",
+                  "flex w-full scroll-mt-24 flex-col gap-5 rounded-card border bg-ink-900 p-7 md:p-8 elev [--elev:6px]",
+                  s.featured ? `border-accent-line [--elev-color:var(--color-btn-shadow)]` : "border-ink-700",
                 )}
               >
                 <div className="flex items-start justify-between">
@@ -69,7 +69,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ lang:
           {SERVICES.models.items.map((m) => (
             <div
               key={m.t}
-              className={cn("reveal flex flex-col gap-4 rounded-card border bg-ink-900 p-8", m.featured ? "border-accent-line" : "border-ink-700")}
+              className={cn("reveal flex flex-col gap-4 rounded-card border bg-ink-900 p-8 elev [--elev:6px]", m.featured ? `border-accent-line [--elev-color:var(--color-btn-shadow)]` : "border-ink-700")}
             >
               <span className={cn(META, m.featured ? "text-accent" : "text-ink-400")}>{m.len}</span>
               <span className="text-2xl leading-[1.15] font-semibold tracking-[-0.02em]">{m.t}</span>

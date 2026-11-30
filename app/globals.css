@@ -39,7 +39,7 @@
 
   --radius-tag: 4px;
   --radius-input: 10px;
-  --radius-card: 16px;
+  --radius-card: 0;
 
   --container-site: 1248px;
 }
@@ -191,6 +191,21 @@ html:not([data-splash]) .splash {
   }
   .elev-press:active:not(:disabled),
   .elev-press[aria-pressed="true"] {
+    transform: translate(calc(var(--elev) - 1px), calc(var(--elev) - 1px));
+    box-shadow: 1px 1px 0 var(--elev-color);
+  }
+  /* A box inside a link (a cover over its caption) presses with the link. */
+  .elev-follow {
+    transition:
+      transform 80ms,
+      box-shadow 80ms,
+      border-color 200ms;
+  }
+  .group:hover .elev-follow {
+    transform: translate(-1px, -1px);
+    box-shadow: calc(var(--elev) + 1px) calc(var(--elev) + 1px) 0 var(--elev-color);
+  }
+  .group:active .elev-follow {
     transform: translate(calc(var(--elev) - 1px), calc(var(--elev) - 1px));
     box-shadow: 1px 1px 0 var(--elev-color);
   }
@@ -810,7 +825,7 @@ html:not([data-splash]) .splash {
 @keyframes reveal {
   from {
     opacity: 0;
-    transform: translateY(28px);
+    translate: 0 28px;
   }
 }
 @keyframes rise-in {

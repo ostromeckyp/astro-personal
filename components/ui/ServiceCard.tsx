@@ -20,8 +20,8 @@ export function ServiceCard({
     <Link
       href={href}
       className={cn(
-        "reveal flex flex-col lg:min-h-[340px] gap-[22px] rounded-card border bg-ink-900 p-7 text-ink-0 transition-[border-color,translate] duration-300 hover:border-accent-line motion-safe:hover:-translate-y-1 md:p-9",
-        featured ? "border-accent-line" : "border-ink-700",
+        "reveal flex flex-col lg:min-h-[340px] gap-[22px] rounded-card border bg-ink-900 p-7 text-ink-0 elev elev-press [--elev:6px] hover:border-accent-line md:p-9",
+        featured ? `border-accent-line [--elev-color:var(--color-btn-shadow)]` : "border-ink-700",
       )}
     >
       <div className="flex items-start justify-between">

@@ -7,7 +7,7 @@ import type { UseCase } from "@/content/site/use-cases";
 function Cover({ useCase }: { useCase: UseCase }) {
   return (
     <ViewTransition name={`use-case-image-${useCase.slug}`}>
-      <div className="relative aspect-[16/10] overflow-hidden rounded-card border border-ink-600 bg-ink-900 transition-colors group-hover:border-accent-line">
+      <div className="relative aspect-[16/10] overflow-hidden rounded-card border border-ink-600 bg-ink-900 elev elev-follow [--elev:6px] group-hover:border-accent-line">
         <Image
           src={useCase.image}
           alt={useCase.alt}

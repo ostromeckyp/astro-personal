@@ -141,7 +141,7 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
       </div>
 
       <div className="site-container pb-24">
-        <div className="reveal flex flex-wrap items-center justify-between gap-8 rounded-card border border-ink-600 bg-ink-900 p-6 md:p-10">
+        <div className="reveal flex flex-wrap items-center justify-between gap-8 rounded-card border border-ink-600 bg-ink-900 p-6 elev [--elev:6px] md:p-10">
           <div className="flex flex-[1_1_420px] flex-wrap items-center gap-5">
             <Image
               src="/images/portrait.jpg"

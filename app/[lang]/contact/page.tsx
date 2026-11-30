@@ -50,7 +50,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
           </ol>
         </div>
       </div>
-      <div className="rounded-card border border-ink-700 bg-ink-900 p-6 md:row-span-2 md:p-10">
+      <div className="rounded-card border border-ink-700 bg-ink-900 p-6 elev [--elev:6px] md:row-span-2 md:p-10">
         <Providers>
           <ContactForm copy={CONTACT.form} success={CONTACT.success} />
         </Providers>

@@ -27,7 +27,7 @@ export default async function TalksPage({ params }: { params: Promise<{ lang: Lo
       <PageHeader label={TALKS.label} title={TALKS.h1} intro={TALKS.intro} />
 
       <section className="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] items-stretch gap-6 pb-28">
-        <div className="reveal flex flex-col gap-5 rounded-card border border-ink-700 bg-ink-900 p-6 md:p-10">
+        <div className="reveal flex flex-col gap-5 rounded-card border border-ink-700 bg-ink-900 p-6 elev [--elev:6px] md:p-10">
           <span className={`${KICKER} text-accent`}>{community.label}</span>
           <span className="text-[36px] leading-[1.05] font-semibold tracking-[-0.03em]">{community.name}</span>
           <p className="text-base leading-[1.6] text-ink-400">{community.body}</p>
@@ -48,7 +48,7 @@ export default async function TalksPage({ params }: { params: Promise<{ lang: Lo
               key={k.title}
               className="reveal grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] items-center gap-x-10 gap-y-6 border-b border-ink-700 py-8"
             >
-              <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-ink-600 bg-ink-900">
+              <div className="relative aspect-[16/10] overflow-hidden border border-ink-600 bg-ink-900">
                 <Image
                   src={k.image}
                   alt={k.alt}
@@ -77,7 +77,7 @@ export default async function TalksPage({ params }: { params: Promise<{ lang: Lo
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-4">
           {gallery.items.map((g) => (
             <figure key={g.image} className="reveal flex flex-col gap-2.5">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-ink-600 bg-ink-900">
+              <div className="relative aspect-[4/5] overflow-hidden border border-ink-600 bg-ink-900">
                 <Image
                   src={g.image}
                   alt={g.alt}
@@ -94,7 +94,7 @@ export default async function TalksPage({ params }: { params: Promise<{ lang: Lo
       </section>
 
       <section className="pb-32">
-        <div className="reveal grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] items-center gap-8 rounded-card border border-accent-line bg-ink-900 p-6 md:p-12">
+        <div className="reveal grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] items-center gap-8 rounded-card border border-accent-line bg-ink-900 p-6 elev [--elev:6px] [--elev-color:var(--color-btn-shadow)] md:p-12">
           <div className="flex flex-col gap-4">
             <span className={`${KICKER} text-accent`}>{team.label}</span>
             <span className="text-[32px] leading-[1.08] font-semibold tracking-[-0.03em]">{team.heading}</span>

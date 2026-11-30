@@ -16,3 +16,19 @@ it("no component still uses btn-3d or --btn-shadow", () => {
     expect(read(f)).not.toMatch(/btn-3d|--btn-shadow/);
   }
 });
+
+it("cards are square", () => {
+  expect(read("app/globals.css")).toMatch(/--radius-card:\s*0;/);
+  const files = [
+    "components/blog/PostCard.tsx",
+    "app/[lang]/talks/page.tsx",
+    "app/[lang]/use-cases/no-code-forms/page.tsx",
+  ];
+  for (const f of files) expect(read(f)).not.toMatch(/rounded-xl|rounded-\[10px\]/);
+  expect(read("app/[lang]/use-cases/salon-replenishment/page.tsx")).not.toMatch(/rounded-xl/);
+});
+
+it("clickable cards press like buttons", () => {
+  for (const f of ["components/ui/ServiceCard.tsx", "components/blog/FeaturedPost.tsx"])
+    expect(read(f)).toMatch(/elev elev-press/);
+});

@@ -88,7 +88,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: Loc
           <section className="pb-32">
             <Link
               href={`/blog/${latest.slug}`}
-              className="reveal grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] items-end gap-8 rounded-card border border-ink-600 bg-ink-900 p-6 text-ink-0 transition-colors hover:border-accent-line md:p-12"
+              className="reveal grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] items-end gap-8 rounded-card border border-ink-600 bg-ink-900 p-6 text-ink-0 elev elev-press [--elev:6px] hover:border-accent-line md:p-12"
             >
               <div className="flex flex-col gap-4">
                 <span className="font-mono text-[11px] tracking-[0.04em] text-accent uppercase">

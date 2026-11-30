@@ -44,7 +44,7 @@ export default async function FormsCasePage({ params }: { params: Promise<{ lang
 
         <aside
           aria-label={disclosure.ariaLabel}
-          className="reveal relative grid grid-cols-1 gap-x-8 gap-y-4 rounded-xl border border-ink-600 bg-ink-900 px-6 py-7 md:grid-cols-[200px_minmax(0,1fr)] md:px-8"
+          className="reveal relative grid grid-cols-1 gap-x-8 gap-y-4 border border-ink-600 bg-ink-900 px-6 py-7 elev [--elev:6px] md:grid-cols-[200px_minmax(0,1fr)] md:px-8"
         >
           <div className="flex flex-col gap-2">
             <span className="font-mono text-[11px] font-medium tracking-[0.04em] text-accent uppercase">{disclosure.label}</span>
@@ -116,7 +116,7 @@ export default async function FormsCasePage({ params }: { params: Promise<{ lang
               <div
                 key={s.n}
                 className={cn(
-                  "reveal flex min-h-40 flex-col gap-2.5 rounded-xl border bg-ink-900 p-5",
+                  "reveal flex min-h-40 flex-col gap-2.5 border bg-ink-900 p-5 elev [--elev:6px]",
                   s.accent ? "border-accent-line" : "border-ink-700",
                 )}
               >

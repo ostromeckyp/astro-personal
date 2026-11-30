@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: Loc
 
 const H2 = "text-[32px] leading-[1.1] font-semibold tracking-[-0.03em]";
 const P = "text-[17px] leading-[1.65] text-ink-400";
-const CARD = "reveal flex flex-col gap-[18px] rounded-card border border-ink-700 bg-ink-900 p-8";
+const CARD = "reveal flex flex-col gap-[18px] rounded-card border border-ink-700 bg-ink-900 p-8 elev [--elev:6px]";
 
 export default async function AboutPage({ params }: { params: Promise<{ lang: Locale }> }) {
   const { lang } = await params;

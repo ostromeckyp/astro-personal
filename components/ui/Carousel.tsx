@@ -42,7 +42,7 @@ export function Carousel({ children, label, prevLabel, nextLabel }: { children: 
         ref={track}
         onScroll={update}
         aria-label={label}
-        className="-mx-6 flex snap-x snap-mandatory scroll-px-6 gap-6 overflow-x-auto overscroll-x-contain px-6 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="-mx-6 -mt-2 -mb-1 flex snap-x snap-mandatory scroll-px-6 gap-6 overflow-x-auto overscroll-x-contain px-6 pt-2 pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {children}
       </ul>

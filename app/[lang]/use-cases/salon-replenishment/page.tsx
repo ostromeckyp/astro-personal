@@ -90,11 +90,11 @@ export default async function SalonCasePage({ params }: { params: Promise<{ lang
               <p className="max-w-[600px] text-base leading-[1.6] text-ink-400">{pwa.body}</p>
             </div>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-5 lg:pt-9">
-              <div className="reveal flex flex-col gap-2 rounded-xl border border-ink-600 p-5">
+              <div className="reveal flex flex-col gap-2 border border-ink-600 p-5 elev [--elev:6px]">
                 <span className="font-mono text-[11px] tracking-[0.04em] text-accent uppercase">{pwa.builtLabel}</span>
                 <span className="text-[15px] leading-[1.5] text-ink-200">{pwa.built}</span>
               </div>
-              <div className="reveal flex flex-col gap-2 rounded-xl border border-ink-600 p-5">
+              <div className="reveal flex flex-col gap-2 border border-ink-600 p-5 elev [--elev:6px]">
                 <span className="font-mono text-[11px] tracking-[0.04em] text-ink-400 uppercase">{pwa.skippedLabel}</span>
                 <span className="text-[15px] leading-[1.5] text-ink-400">{pwa.skipped}</span>
               </div>
@@ -134,7 +134,7 @@ export default async function SalonCasePage({ params }: { params: Promise<{ lang
           </div>
 
           <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-3">
-            <div className="reveal flex items-start gap-4 rounded-xl border border-ink-600 bg-ink-900 px-6 py-5">
+            <div className="reveal flex items-start gap-4 border border-ink-600 bg-ink-900 px-6 py-5 elev [--elev:6px]">
               <span aria-hidden="true" className="size-9 shrink-0 rounded-[10px] bg-sakura-500" />
               <div className="flex min-w-0 flex-col gap-1">
                 <div className="flex justify-between gap-3">
