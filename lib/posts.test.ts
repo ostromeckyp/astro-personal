@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import { describe, expect, it } from "vitest";
+import { POST_CATEGORIES } from "./post-categories";
 import { POST_IMAGES } from "./post-images";
 import { getAllPosts, getPostBySlug, parsePostDate, renderMarkdown } from "./posts";
 
@@ -19,8 +20,8 @@ describe("getAllPosts", () => {
     expect(posts.every((p) => p.image.startsWith("/images/blog/"))).toBe(true);
   });
 
-  it("uses the two filter categories", () => {
-    expect(new Set(posts.map((p) => p.category))).toEqual(new Set(["Artificial Intelligence", "Angular"]));
+  it("uses only the filter categories", () => {
+    expect(posts.every((p) => (POST_CATEGORIES as readonly string[]).includes(p.category))).toBe(true);
   });
 
   it("computes reading time from word count", () => {

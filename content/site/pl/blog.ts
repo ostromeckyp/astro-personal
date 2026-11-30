@@ -15,8 +15,10 @@ export const BLOG: typeof B = {
   empty: "Nie ma jeszcze wpisów w tym temacie.",
   topics: [
     { value: "all", label: "Wszystkie" },
+    { value: "Web Development", label: "Web development" },
+    { value: "Apps", label: "Aplikacje" },
+    { value: "Industry News", label: "Branża IT" },
     { value: "Artificial Intelligence", label: "Sztuczna inteligencja" },
-    { value: "Angular", label: "Angular" },
   ],
 };
 
@@ -52,18 +54,18 @@ export const POST_COPY: Record<string, { excerpt: string; label: string; imageAl
     excerpt: "Ten sam wzorzec Flux co w części pierwszej, teraz z connect z ngxtension: bez ręcznych subskrypcji i z jednym handlerem błędów zamiast setek akcji failure.",
     label: "angular · stan",
     imageAlt: "Ilustracja: logo Angulara w centrum cyklu przepływu stanu",
-    category: "Angular",
+    category: "web development",
   },
   "mastering-angular-host-property": {
     excerpt: "Jak nowa właściwość host zastępuje @HostListener i @HostBinding, działa z sygnałami i jak zmigrować kod skryptem z ngxtension.",
     label: "angular",
     imageAlt: "Ilustracja: lis w okularach pracujący przy komputerze",
-    category: "Angular",
+    category: "web development",
   },
   "you-dont-need-another-state-management-library": {
     excerpt: "Mój pierwszy wpis. Sygnały i kilka operatorów RxJS dają korzyści Reduxa bez kolejnej zależności, na przykładzie aplikacji pogodowej.",
     label: "angular · stan",
     imageAlt: "Stos gofrów na kolorowym talerzu",
-    category: "Angular",
+    category: "web development",
   },
 };

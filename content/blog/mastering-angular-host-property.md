@@ -5,7 +5,7 @@ date: "2025-03-13"
 image: "/images/blog/angular-host-property.jpg"
 imageAlt: "Illustration: a fox in glasses working at a computer"
 imagePosition: "50% 40%"
-category: "Angular"
+category: "Web Development"
 label: "angular"
 slug: mastering-angular-host-property
 ---

@@ -15,8 +15,10 @@ export const BLOG = {
   empty: "No posts in this topic yet.",
   topics: [
     { value: "all", label: "All" },
+    { value: "Web Development", label: "Web development" },
+    { value: "Apps", label: "Apps" },
+    { value: "Industry News", label: "Industry news" },
     { value: "Artificial Intelligence", label: "Artificial intelligence" },
-    { value: "Angular", label: "Angular" },
   ] satisfies { value: Topic; label: string }[],
 };
 

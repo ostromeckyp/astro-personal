@@ -12,12 +12,13 @@ import remarkRehype from "remark-rehype";
 import type { ThemeRegistrationRaw } from "shiki";
 import { unified } from "unified";
 import { isExternalUrl } from "./external-link";
+import type { PostCategory } from "./post-categories";
 import { POST_IMAGES } from "./post-images";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "blog");
 const WORDS_PER_MINUTE = 200;
 
-export type PostCategory = "Artificial Intelligence" | "Angular";
+export type { PostCategory };
 
 export interface PostSummary {
   title: string;

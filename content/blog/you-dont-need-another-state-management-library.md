@@ -5,7 +5,7 @@ date: "2024-07-17"
 image: "/images/blog/state-management.jpg"
 imageAlt: "A stack of waffles on a colourful plate"
 imagePosition: "50% 50%"
-category: "Angular"
+category: "Web Development"
 label: "angular · state"
 slug: you-dont-need-another-state-management-library
 ---

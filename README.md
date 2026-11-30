@@ -56,7 +56,7 @@ date: "YYYY-MM-DD"
 image: "/images/blog/..."
 imageAlt: "..."
 imagePosition: "50% 50%"  # optional
-category: "Artificial Intelligence"  # or "Angular"; drives the blog filter
+category: "Artificial Intelligence"  # one of POST_CATEGORIES in lib/post-categories.ts; drives the blog filter
 label: "..."  # shown on cards
 slug: "url-slug"
 ---

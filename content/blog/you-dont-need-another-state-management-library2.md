@@ -5,7 +5,7 @@ date: "2026-03-12"
 image: "/images/blog/state-management-vol-2.jpg"
 imageAlt: "Illustration: the Angular logo at the centre of a state flow cycle"
 imagePosition: "50% 50%"
-category: "Angular"
+category: "Web Development"
 label: "angular · state"
 slug: you-dont-need-another-state-management-library2
 ---

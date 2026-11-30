@@ -1,4 +1,5 @@
-import type { PostCategory, PostSummary } from "./posts";
+import { POST_CATEGORIES, type PostCategory } from "./post-categories";
+import type { PostSummary } from "./posts";
 
 export type Topic = "all" | PostCategory;
 
@@ -14,7 +15,7 @@ export function filterPosts(posts: PostSummary[], topic: Topic): PostSummary[] {
 export type BlogView = "grid" | "list";
 export type BlogState = { topic: Topic; view: BlogView };
 
-const TOPICS: readonly string[] = ["all", "Artificial Intelligence", "Angular"];
+const TOPICS: readonly string[] = ["all", ...POST_CATEGORIES];
 
 /** Reads the blog's filter and view from a URL query, falling back to the defaults. */
 export function parseBlogState(search: string): BlogState {

@@ -8,13 +8,13 @@ const slugs = (list: PostSummary[]) => list.map((p) => p.slug);
 describe("filterPosts", () => {
   const posts = [
     post("ai", "Artificial Intelligence"),
-    post("angular1", "Angular"),
-    post("angular2", "Angular"),
-    post("angular3", "Angular"),
+    post("web1", "Web Development"),
+    post("web2", "Web Development"),
+    post("web3", "Web Development"),
   ];
 
   it("leaves the newest post out of All, since it is featured", () => {
-    expect(slugs(filterPosts(posts, "all"))).toEqual(["angular1", "angular2", "angular3"]);
+    expect(slugs(filterPosts(posts, "all"))).toEqual(["web1", "web2", "web3"]);
   });
 
   it("keeps the featured post in its own topic", () => {
@@ -22,7 +22,7 @@ describe("filterPosts", () => {
   });
 
   it("lists every post of a topic", () => {
-    expect(slugs(filterPosts(posts, "Angular"))).toEqual(["angular1", "angular2", "angular3"]);
+    expect(slugs(filterPosts(posts, "Web Development"))).toEqual(["web1", "web2", "web3"]);
   });
 
   it("handles no posts", () => {
@@ -42,6 +42,10 @@ describe("blog state in the URL", () => {
 
   it("keeps default URLs clean", () => {
     expect(blogSearch({ topic: "all", view: "grid" })).toBe("");
+  });
+
+  it("accepts every category as a topic", () => {
+    expect(parseBlogState("?topic=Apps").topic).toBe("Apps");
   });
 
   it("ignores unknown values", () => {
