@@ -31,6 +31,11 @@
 
   --font-sans: var(--font-geist), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-pixel: var(--font-geist-pixel), var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Hard button shadows: a dim olive under lime, a dark line under outlined buttons. */
+  --color-btn-shadow: #3a3f22;
+  --color-btn-shadow-2: var(--color-ink-700);
 
   --radius-tag: 4px;
   --radius-input: 10px;
@@ -57,6 +62,8 @@
   --color-danger-300: #b3121f;
   --color-prose: #2b2b34;
   --color-accent-line: #7a9900;
+  --color-btn-shadow: #0a0a0f;
+  --color-btn-shadow-2: var(--color-ink-500);
 }
 
 /* Screens (case-study stages, code blocks) keep the dark palette in both themes.
@@ -161,6 +168,25 @@ html:not([data-splash]) .splash {
     content: "";
     position: absolute;
     inset: -12px;
+  }
+
+  /* Square button on a hard shadow: lifts a pixel on hover, presses into the shadow on click.
+     Variants set --btn-shadow. */
+  .btn-3d {
+    box-shadow: 4px 4px 0 var(--btn-shadow);
+    transition:
+      transform 80ms,
+      box-shadow 80ms,
+      background-color 200ms,
+      border-color 200ms;
+  }
+  .btn-3d:hover:not(:disabled) {
+    transform: translate(-1px, -1px);
+    box-shadow: 5px 5px 0 var(--btn-shadow);
+  }
+  .btn-3d:active:not(:disabled) {
+    transform: translate(3px, 3px);
+    box-shadow: 1px 1px 0 var(--btn-shadow);
   }
 
   /* Site container: 1248 max width, 24 gutter. */

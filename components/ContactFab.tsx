@@ -221,7 +221,7 @@ export function ContactFab({ copy }: { copy: typeof FAB }) {
         aria-expanded={open}
         aria-label={open ? copy.close : copy.open}
         onClick={() => (open ? close() : (setClosing(false), setShown(true)))}
-        className="relative flex size-14 items-center justify-center rounded-full bg-sakura-500 text-on-accent shadow-[0_8px_24px_rgb(0_0_2/0.35)] transition-colors hover:bg-sakura-300"
+        className="btn-3d relative flex size-14 items-center justify-center border-2 border-sakura-500 bg-sakura-500 text-on-accent [--btn-shadow:var(--color-btn-shadow)] hover:border-sakura-300 hover:bg-sakura-300"
       >
         <svg aria-hidden="true" width="24" height="24" viewBox="40 40 48 48" fill="currentColor" className="fab-star absolute">
           <path d="M64 40Q67.36 60.64 88 64Q67.36 67.36 64 88Q60.64 67.36 40 64Q60.64 60.64 64 40Z" />

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Geist_Pixel } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import { Nav } from "@/components/Nav";
@@ -28,6 +28,13 @@ const geistMono = Geist_Mono({
     display: "swap",
     preload: false,
     variable: "--font-geist-mono",
+});
+
+// Pixel lettering for the hero h1 and card numbers. Preloaded: the hero h1 is the home page's LCP.
+const geistPixel = Geist_Pixel({
+    subsets: ["latin", "latin-ext"],
+    display: "swap",
+    variable: "--font-geist-pixel",
 });
 
 export function generateStaticParams() {
@@ -62,7 +69,7 @@ export default async function RootLayout({ children, params }: { children: React
     const lang: Locale = rawLang;
     const { COMMON, FAB, FOOTER, NAV_CTA, NAV_LINKS } = getDictionary(lang);
     return (
-        <html lang={lang} data-scroll-behavior="smooth" className={`${geist.variable} ${geistMono.variable}`} suppressHydrationWarning>
+        <html lang={lang} data-scroll-behavior="smooth" className={`${geist.variable} ${geistMono.variable} ${geistPixel.variable}`} suppressHydrationWarning>
         <head>
             {/* Sets data-theme before first paint, so the page never flashes the other theme. */}
             <script dangerouslySetInnerHTML={{__html: THEME_SCRIPT}}/>
