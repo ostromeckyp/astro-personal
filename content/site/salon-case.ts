@@ -5,7 +5,7 @@ const img = (name: string) => `/images/use-cases/${name}`;
 
 export const SALON_CASE = {
   label: "Use case · beauty & barber retail",
-  title: "Agentic replenishment for a salon network.",
+  title: "Agentic replenishment for a salon network",
   lede: "Custom software where salons order stock from HQ in plain language. An AI agent turns the request into a checked proposal, and people stay in control of every unit that moves.",
   stack: ["AI agent", "LLM", "RAG", "Firebase", "Human-in-the-loop"],
   story: [
@@ -16,7 +16,7 @@ export const SALON_CASE = {
   ] satisfies StoryItem[],
   hero: {
     kicker: "01 · agentic replenishment",
-    heading: "Say it. Get a checked order.",
+    heading: "Say it. Get a checked order",
     url: "barberhq · salon legnicka · inventory",
     src: img("salon-assistant.jpg"),
     alt: "Salon inventory with the AI assistant panel: a Polish request for 6 Mattifier and 4 Savage beard oils turned into a request list with HQ and salon stock impact",
@@ -75,7 +75,7 @@ export const SALON_CASE = {
   ] satisfies Shot[],
   procedures: {
     n: "fig. 06",
-    heading: "Answers with receipts.",
+    heading: "Answers with receipts",
     body: "A procedures assistant answers staff questions such as “we received a damaged product, what now?” step by step, with every step linked to its source document, version and page. Guidance only: it can't change stock, file claims or grant replacements.",
     note: "safe by design, not by prompt",
     url: "barberhq · procedures · assistant",
@@ -85,7 +85,7 @@ export const SALON_CASE = {
   },
   pwa: {
     n: "fig. 07–09 · salon perspective",
-    heading: "Phone-first for the people on the floor. No app store.",
+    heading: "Phone-first for the people on the floor. No app store",
     body: "Salon staff work from their phones, so the salon side is a PWA installed from a link. The one native feature they asked for, push notifications when an order is approved, dispatched or has an issue, ships through web push. The business didn't need a camera, offline sync or native SDKs, so the app doesn't have them.",
     builtLabel: "built",
     built: "One responsive codebase · installable PWA · web push for status updates · same auth and rules as desktop",

@@ -3,7 +3,7 @@ import type { ABOUT as EN } from "../about";
 export const ABOUT: typeof EN = {
   portraitAlt: "Portret Pawła Ostromeckiego",
   label: "o mnie",
-  h1: "Cześć, jestem Paweł.",
+  h1: "Cześć, jestem Paweł",
   p1: "Pomagam firmom wprowadzić AI do codziennych procesów i buduję do tego oprogramowanie: aplikacje webowe i mobilne, strony internetowe i opiekę po wdrożeniu.",
   p2: "Pracujesz bezpośrednio ze mną, od pierwszej rozmowy po wsparcie po starcie. Mówię wcześnie, kiedy coś się nie opłaci, i buduję etapami, które widzisz i oceniasz po drodze. Na koniec kod, dokumentacja i wiedza zostają w Twoim zespole.",
   p3: "Tłumaczenie decyzji technicznych prostym językiem to część mojej pracy. Prowadzę społeczność Angular Wrocław (meetupy, prelekcje, warsztaty), a moje projekty open source znajdziesz na GitHubie jako",

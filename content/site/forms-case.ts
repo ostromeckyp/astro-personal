@@ -5,7 +5,7 @@ const img = (name: string) => `/images/use-cases/${name}`;
 
 export const FORMS_CASE = {
   label: "Use case · regtech · client work",
-  title: "No-code forms for a regulated industry.",
+  title: "No-code forms for a regulated industry",
   lede: "A drag-and-drop platform where analysts build compliance forms (registrations, filings, multi-step applications) and wire them to real APIs without writing code. I work on it as an external contract engineer, contributing to its product design and architecture, and I'm now helping the client's team bring an AI agent into the same workflow.",
   stack: ["Angular", "Drag & drop", "OpenAPI bindings", "Rules engine", "MCP", "AI agent"],
   story: [
@@ -24,7 +24,7 @@ export const FORMS_CASE = {
   },
   hero: {
     kicker: "01 · no-code forms · client work",
-    heading: "Compliance forms, drag and drop.",
+    heading: "Compliance forms, drag and drop",
     url: "form designer · step form · registration",
     src: img("forms-designer.jpg"),
     alt: "Form designer: component palette on the left, a multi-step registration form on the canvas with per-step problem counters",
@@ -60,7 +60,7 @@ export const FORMS_CASE = {
   ] satisfies Shot[],
   docs: {
     n: "fig. 04",
-    heading: "A product people can learn alone.",
+    heading: "A product people can learn alone",
     body: "The guide lives inside the app: plain-language explanations for form builders, “Technical” boxes for whoever wires up APIs, recipes for common needs, and a host-integration section for embedding forms in other applications.",
     url: "form designer · how to use · getting started",
     src: img("forms-guide.jpg"),
@@ -69,7 +69,7 @@ export const FORMS_CASE = {
   },
   mcp: {
     label: "current engagement · MCP server",
-    heading: "An AI agent in the form workflow.",
+    heading: "An AI agent in the form workflow",
     body: "With the client's team, I'm building an MCP server that exposes the platform to an AI agent as tools. The agent drafts a form from a JSON Schema or a regulation's requirements, the designer validates it like any human-built form, and a person reviews and publishes. The agent speeds up the first 80% and never skips the checks.",
     notes: ["same validation, same review, same publish step", "the agent proposes, people approve"],
     flow: [

@@ -2,7 +2,7 @@ import type { SERVICES as EN } from "../services";
 
 export const SERVICES: typeof EN = {
   label: "usługi",
-  h1: "Oprogramowanie dla Twojej firmy. Z AI tam, gdzie się opłaca.",
+  h1: "Oprogramowanie dla Twojej firmy. Z AI tam, gdzie się opłaca",
   intro:
     "Aplikacje webowe i mobilne, strony, workflowy AI, audyty i opieka po starcie.",
   /** Currency of the numeric `priceFrom` below, for structured data. */
@@ -77,7 +77,7 @@ export const SERVICES: typeof EN = {
   ],
   models: {
     label: "jak zacząć z ai",
-    heading: "Projekty AI: zacznij od małego. Zostaw to, co działa.",
+    heading: "Projekty AI: zacznij od małego. Zostaw to, co działa",
     items: [
       { len: "1 do 2 tygodni", price: "Wycena indywidualna", t: "Discovery", d: "Warsztaty z zespołem, mapa miejsc, gdzie AI ma sens, i rekomendacja z szacunkiem nakładu i ryzyka." },
       {
@@ -91,7 +91,7 @@ export const SERVICES: typeof EN = {
   },
   faq: {
     label: "pytania",
-    heading: "Zanim zapytasz.",
+    heading: "Zanim zapytasz",
     items: [
       { q: "Pracujesz zdalnie?", a: "Tak. Mieszkam we Wrocławiu i pracuję zdalnie z zespołami z całego świata. Warsztaty na miejscu są możliwe." },
       {

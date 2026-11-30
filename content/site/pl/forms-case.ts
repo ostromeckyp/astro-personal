@@ -4,7 +4,7 @@ import { FORMS_CASE as EN } from "../forms-case";
 export const FORMS_CASE: typeof EN = {
   ...EN,
   label: "Wdrożenie · regtech · praca dla klienta",
-  title: "Formularze no-code dla branży regulowanej.",
+  title: "Formularze no-code dla branży regulowanej",
   lede: "Platforma typu przeciągnij i upuść, w której analitycy budują formularze compliance, czyli rejestracje, zgłoszenia i wieloetapowe wnioski, i łączą je z prawdziwymi API bez pisania kodu. Pracuję przy niej jako zewnętrzny inżynier na kontrakcie, współtworzę projekt produktu i architekturę, a teraz pomagam zespołowi klienta wprowadzić do tego samego procesu agenta AI.",
   stack: ["Angular", "Przeciągnij i upuść", "Powiązania OpenAPI", "Silnik reguł", "MCP", "Agent AI"],
   story: [
@@ -24,7 +24,7 @@ export const FORMS_CASE: typeof EN = {
   hero: {
     ...EN.hero,
     kicker: "01 · formularze no-code · praca dla klienta",
-    heading: "Formularze compliance, przeciągnij i upuść.",
+    heading: "Formularze compliance, przeciągnij i upuść",
     alt: "Projektant formularzy: paleta komponentów po lewej, wieloetapowy formularz rejestracyjny na płótnie z licznikami problemów dla każdego etapu",
     pill: "59 problemów wykrytych przed publikacją",
     n: "rys. 01",
@@ -38,13 +38,13 @@ export const FORMS_CASE: typeof EN = {
   docs: {
     ...EN.docs,
     n: "rys. 04",
-    heading: "Produkt, którego można nauczyć się samemu.",
+    heading: "Produkt, którego można nauczyć się samemu",
     body: "Przewodnik jest wbudowany w aplikację: proste wyjaśnienia dla twórców formularzy, sekcje „Technical” dla osób łączących API, gotowe przepisy na typowe potrzeby i część o integracji formularzy z innymi aplikacjami.",
     alt: "Wbudowany przewodnik dla początkujących z tabelą sekcji przewodnika",
   },
   mcp: {
     label: "obecna współpraca · serwer MCP",
-    heading: "Agent AI w procesie tworzenia formularzy.",
+    heading: "Agent AI w procesie tworzenia formularzy",
     body: "Razem z zespołem klienta buduję serwer MCP, który udostępnia platformę agentowi AI jako zestaw narzędzi. Agent tworzy szkic formularza na podstawie JSON Schema lub wymagań regulacji, projektant waliduje go jak każdy formularz zbudowany przez człowieka, a człowiek sprawdza i publikuje. Agent przyspiesza pierwsze 80% i nigdy nie pomija kontroli.",
     notes: ["ta sama walidacja, ten sam przegląd, ten sam krok publikacji", "agent proponuje, ludzie zatwierdzają"],
     flow: [

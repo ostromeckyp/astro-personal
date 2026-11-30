@@ -3,7 +3,7 @@ import type { CONTACT as EN } from "../contact";
 
 export const CONTACT: typeof EN = {
   label: "kontakt",
-  h1: "Porozmawiajmy o Twoim projekcie.",
+  h1: "Porozmawiajmy o Twoim projekcie",
   intro: "Napisz, czego potrzebujesz. Pierwsza 30-minutowa rozmowa jest bezpłatna i bez zobowiązań, a odpowiadam w 1 dzień roboczy.",
   steps: {
     label: "co dalej",
@@ -51,7 +51,7 @@ export const CONTACT: typeof EN = {
     },
   },
   success: {
-    title: "Dzięki, wiadomość dotarła.",
+    title: "Dzięki, wiadomość dotarła",
     body: "Odezwę się wkrótce. W międzyczasie zajrzyj do wdrożeń.",
     link: "Zobacz wdrożenia",
   },

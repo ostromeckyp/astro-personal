@@ -4,7 +4,7 @@ type FaqItem = { q: string; a: string; logos?: Tech[] };
 
 export const SERVICES = {
   label: "services",
-  h1: "Software for your business. AI where it pays off.",
+  h1: "Software for your business. AI where it pays off",
   intro:
     "Web and mobile apps, websites, AI workflows, audits and care after launch.",
   /** Currency of the numeric `priceFrom` below, for structured data. */
@@ -79,7 +79,7 @@ export const SERVICES = {
   ],
   models: {
     label: "ways to start with ai",
-    heading: "AI projects: start small. Keep what works.",
+    heading: "AI projects: start small. Keep what works",
     items: [
       { len: "1 to 2 weeks", price: "Individual quote", t: "Discovery", d: "Workshops with your team, a map of where AI fits, and a recommendation with effort and risk." },
       {
@@ -93,7 +93,7 @@ export const SERVICES = {
   },
   faq: {
     label: "questions",
-    heading: "Before you ask.",
+    heading: "Before you ask",
     items: [
       { q: "Do you work remotely?", a: "Yes. I am based in Wrocław, Poland, and work remotely with teams worldwide. On-site workshops are possible." },
       {

@@ -48,8 +48,8 @@ describe("dictionaries", () => {
   });
 
   it("lead with software, not only AI", () => {
-    expect(getDictionary("pl").HOME.hero.h1).toBe("Oprogramowanie\ndla prawdziwego biznesu.");
-    expect(getDictionary("en").HOME.hero.h1).toBe("Software for\nreal business.");
+    expect(getDictionary("pl").HOME.hero.h1).toBe("Oprogramowanie\ndla prawdziwego biznesu");
+    expect(getDictionary("en").HOME.hero.h1).toBe("Software for\nreal business");
   });
 
   it("list services as one set with compact cards", () => {

@@ -2,7 +2,7 @@ import type { TALKS as EN } from "../talks";
 
 export const TALKS: typeof EN = {
   label: "wystąpienia i społeczność",
-  h1: "Na scenie i w społeczności.",
+  h1: "Na scenie i w społeczności",
   intro:
     "Prowadzę społeczność Angular Wrocław, występuję na meetupach i konferencjach i jeżdżę tam, gdzie spotyka się środowisko frontendowe. Te same tematy mogę poprowadzić jako warsztat dla Twojego zespołu.",
   community: {
@@ -79,7 +79,7 @@ export const TALKS: typeof EN = {
   },
   team: {
     label: "dla Twojego zespołu",
-    heading: "Warsztaty z workflowów AI dla zespołów inżynierskich i biznesowych.",
+    heading: "Warsztaty z workflowów AI dla zespołów inżynierskich i biznesowych",
     body: "Sesje półdniowe lub całodniowe: gdzie AI pasuje do Twoich procesów, jak agenci i MCP działają w praktyce i jak bezpiecznie wdrażać funkcje AI.",
     cta: "Zaproś mnie",
   },

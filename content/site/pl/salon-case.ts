@@ -4,7 +4,7 @@ import { SALON_CASE as EN } from "../salon-case";
 export const SALON_CASE: typeof EN = {
   ...EN,
   label: "Wdrożenie · branża beauty i barber",
-  title: "Agentowe zamówienia dla sieci salonów.",
+  title: "Agentowe zamówienia dla sieci salonów",
   lede: "Oprogramowanie na zamówienie, w którym salony zamawiają towar z centrali zwykłym językiem. Agent AI zamienia prośbę w sprawdzoną propozycję, a ludzie zachowują kontrolę nad każdą sztuką towaru.",
   stack: ["Agent AI", "LLM", "RAG", "Firebase", "Człowiek w pętli"],
   story: [
@@ -16,7 +16,7 @@ export const SALON_CASE: typeof EN = {
   hero: {
     ...EN.hero,
     kicker: "01 · agentowe zamówienia",
-    heading: "Mówisz, dostajesz sprawdzone zamówienie.",
+    heading: "Mówisz, dostajesz sprawdzone zamówienie",
     alt: "Magazyn salonu z panelem asystenta AI: polska prośba o 6 Mattifierów i 4 olejki Savage zamieniona w listę zamówienia z wpływem na stan w centrali i salonie",
     n: "rys. 01",
     captionLead: "Zwykły język na wejściu, uporządkowane zamówienie na wyjściu.",
@@ -32,7 +32,7 @@ export const SALON_CASE: typeof EN = {
   procedures: {
     ...EN.procedures,
     n: "rys. 06",
-    heading: "Odpowiedzi ze źródłami.",
+    heading: "Odpowiedzi ze źródłami",
     body: "Asystent procedur odpowiada na pytania pracowników, na przykład „dostaliśmy uszkodzony produkt, co teraz?”, krok po kroku, a każdy krok linkuje do dokumentu źródłowego, wersji i strony. Tylko wskazówki: nie zmienia stanów, nie składa reklamacji i nie przyznaje wymian.",
     note: "bezpieczne z założenia, nie dzięki promptowi",
     alt: "Asystent procedur odpowiada, co zrobić z uszkodzonym produktem, z numerowanymi krokami i cytowanymi dokumentami",
@@ -40,7 +40,7 @@ export const SALON_CASE: typeof EN = {
   pwa: {
     ...EN.pwa,
     n: "rys. 07–09 · perspektywa salonu",
-    heading: "Pod telefon, bo na nim pracuje salon. Bez sklepu z aplikacjami.",
+    heading: "Pod telefon, bo na nim pracuje salon. Bez sklepu z aplikacjami",
     body: "Pracownicy salonów pracują na telefonach, więc strona salonu to PWA instalowane z linku. Jedyna natywna funkcja, o którą prosili, czyli powiadomienia, gdy zamówienie zostanie zatwierdzone, wysłane lub ma problem, działa przez web push. Firma nie potrzebowała aparatu, synchronizacji offline ani natywnych SDK, więc aplikacja ich nie ma.",
     builtLabel: "zbudowane",
     built: "Jeden responsywny kod · PWA do zainstalowania · web push dla statusów · te same logowanie i reguły co na desktopie",

@@ -1,7 +1,7 @@
 export const HOME = {
   hero: {
     groups: ["apps and\nwebsites\nbuilt to fit", "ai workflows\nfor real\nprocesses", "safe to run\nin production"],
-    h1: "Software for\nreal business.",
+    h1: "Software for\nreal business",
     cta: "Free 30-min consultation",
     ctaNote: "No commitment · reply within 1 business day",
     cta2: "See use cases",
@@ -78,7 +78,7 @@ export const HOME = {
   about: {
     portraitAlt: "Portrait of Paweł Ostromecki",
     label: "about",
-    heading: "You talk to the person who builds it.",
+    heading: "You talk to the person who builds it",
     body: "No account managers, no handoffs. From the first call to care after launch, you work with me directly.",
     more: "More about me",
     talks: "Talks and community",

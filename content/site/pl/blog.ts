@@ -2,7 +2,7 @@ import type { ARTICLE as A, BLOG as B } from "../blog";
 
 export const BLOG: typeof B = {
   label: "blog",
-  h1: "Notatki z pracy.",
+  h1: "Notatki z pracy",
   intro: "O AI w codziennej pracy inżyniera, Angularze i zarządzaniu stanem bez zbędnych bibliotek. Wpisy są po angielsku.",
   read: "Czytaj",
   latest: "najnowszy",

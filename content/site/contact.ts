@@ -1,7 +1,7 @@
 import { INSTAGRAM_URL } from "@/lib/site";
 export const CONTACT = {
   label: "contact",
-  h1: "Let's talk about your project.",
+  h1: "Let's talk about your project",
   intro: "Tell me what you need. The first 30-minute call is free and without commitment, and I reply within 1 business day.",
   steps: {
     label: "what happens next",
@@ -49,7 +49,7 @@ export const CONTACT = {
     },
   },
   success: {
-    title: "Thanks, message received.",
+    title: "Thanks, message received",
     body: "I will get back to you soon. In the meantime, have a look at the use cases.",
     link: "See use cases",
   },

@@ -3,7 +3,7 @@ import type { HOME as EN } from "../home";
 export const HOME: typeof EN = {
   hero: {
     groups: ["aplikacje\ni strony\nna miarę", "workflowy AI\ndla realnych\nprocesów", "bezpieczne\nna produkcji"],
-    h1: "Oprogramowanie\ndla prawdziwego biznesu.",
+    h1: "Oprogramowanie\ndla prawdziwego biznesu",
     cta: "Bezpłatna konsultacja (30 min)",
     ctaNote: "Bez zobowiązań · odpowiadam w 1 dzień roboczy",
     cta2: "Zobacz wdrożenia",
@@ -80,7 +80,7 @@ export const HOME: typeof EN = {
   about: {
     portraitAlt: "Portret Pawła Ostromeckiego",
     label: "o mnie",
-    heading: "Rozmawiasz z osobą, która to buduje.",
+    heading: "Rozmawiasz z osobą, która to buduje",
     body: "Bez opiekunów klienta i przekazywania dalej. Od pierwszej rozmowy po opiekę po starcie pracujesz bezpośrednio ze mną.",
     more: "Więcej o mnie",
     talks: "Wystąpienia i społeczność",

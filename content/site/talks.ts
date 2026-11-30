@@ -1,6 +1,6 @@
 export const TALKS = {
   label: "talks and community",
-  h1: "On stage and in the community.",
+  h1: "On stage and in the community",
   intro:
     "I lead the Angular Wrocław community, speak at meetups and conferences, and show up wherever the frontend crowd gets together. I can run the same topics as a workshop for your team.",
   community: {
@@ -77,7 +77,7 @@ export const TALKS = {
   },
   team: {
     label: "for your team",
-    heading: "Workshops on AI workflows for engineering and business teams.",
+    heading: "Workshops on AI workflows for engineering and business teams",
     body: "Half-day or full-day sessions: where AI fits in your processes, how agents and MCP work in practice, and how to ship AI features safely.",
     cta: "Invite me to speak",
   },

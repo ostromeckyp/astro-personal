@@ -2,7 +2,7 @@ import type { Topic } from "@/lib/post-list";
 
 export const BLOG = {
   label: "blog",
-  h1: "Notes from the work.",
+  h1: "Notes from the work",
   intro: "On AI in day-to-day engineering, Angular, and managing state without reaching for another library.",
   read: "Read",
   latest: "latest",
