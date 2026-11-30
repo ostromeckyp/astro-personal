@@ -87,13 +87,18 @@ export function HowSteps({ steps }: { steps: Step[] }) {
               onClick={() => pick(i)}
               onKeyDown={(e) => onKey(e, i)}
               className={cn(
-                "relative flex w-full items-baseline gap-4 border-b border-ink-700 py-5 text-left md:row-start-1 md:border-b-0 md:pt-7 md:pb-6",
+                "relative flex w-full items-baseline gap-4 border-b max-md:items-center border-ink-700 py-5 text-left md:row-start-1 md:border-b-0 md:pt-7 md:pb-6",
                 COLUMN[i],
               )}
             >
-              <span className="font-mono text-xs text-accent">{s.n}</span>
+              <span className="font-pixel text-sm text-accent">{s.n}</span>
               <span className={cn("text-xl font-medium tracking-[-0.015em] transition-colors", open ? "text-ink-0" : "text-ink-400 hover:text-ink-0")}>
                 {s.tab}
+              </span>
+              {/* Mobile: a plus that turns into a minus, so the rows read as expandable. */}
+              <span aria-hidden="true" className="relative ml-auto grid size-7 shrink-0 place-items-center border-2 border-ink-500 md:hidden">
+                <span className="col-start-1 row-start-1 h-0.5 w-3 bg-ink-0" />
+                <span className={cn("col-start-1 row-start-1 h-3 w-0.5 bg-ink-0 motion-safe:transition-transform motion-safe:duration-200", open && "scale-y-0")} />
               </span>
               <span aria-hidden="true" className="absolute inset-x-0 -top-px hidden h-0.5 md:block">
                 {open && (
