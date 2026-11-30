@@ -32,3 +32,10 @@ it("clickable cards press like buttons", () => {
   for (const f of ["components/ui/ServiceCard.tsx", "components/blog/FeaturedPost.tsx"])
     expect(read(f)).toMatch(/elev elev-press/);
 });
+
+it("contact form chips and fields are square and elevated", () => {
+  const src = read("components/ContactForm.tsx");
+  expect(src).not.toMatch(/rounded-full|rounded-input/);
+  expect(src).toMatch(/elev elev-press/);
+  expect(src).not.toMatch(/rgba\(204,255,0,0\.18\)/);
+});

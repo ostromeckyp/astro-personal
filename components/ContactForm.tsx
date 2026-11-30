@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 import { CONTACT_TOPICS, type ContactInput, createContactSchema } from "@/lib/contact-schema";
 
 const FIELD =
-  "rounded-input border border-ink-600 bg-ink-950 text-base text-ink-0 outline-none placeholder:text-ink-400 focus:border-accent-line focus:shadow-[0_0_0_4px_rgba(204,255,0,0.18)] aria-invalid:border-danger-500 aria-invalid:focus:shadow-[0_0_0_4px_rgba(255,77,94,0.18)]";
+  "border border-ink-600 bg-ink-950 text-base text-ink-0 outline-none placeholder:text-ink-400 focus:border-accent-line focus:shadow-[4px_4px_0_var(--color-accent-line)] aria-invalid:border-danger-500 aria-invalid:focus:shadow-[4px_4px_0_var(--color-danger-500)]";
 
 function FieldError({ id, message }: { id: string; message?: string }) {
   if (!message) return null;
@@ -62,7 +62,7 @@ export function ContactForm({ copy, success }: { copy: typeof CONTACT.form; succ
                 aria-pressed={pressed}
                 onClick={() => setValue("topic", t.value)}
                 className={cn(
-                  "h-11 rounded-full border px-4 text-sm transition-colors",
+                  "elev elev-press h-11 border px-4 text-sm [--elev:3px]",
                   pressed ? "border-ink-0 bg-ink-0 text-ink-950" : "border-ink-600 text-ink-200 hover:border-ink-500",
                 )}
               >
