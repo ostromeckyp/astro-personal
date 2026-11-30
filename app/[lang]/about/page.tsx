@@ -8,6 +8,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { sectionBreadcrumbs } from "@/lib/structured-data";
 import { getDictionary } from "@/lib/dictionary";
 import type { Locale } from "@/lib/i18n";
+import { CountUp } from "@/components/ui/CountUp";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: Locale }> }): Promise<Metadata> {
   const { lang } = await params;
@@ -58,7 +59,9 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: Lo
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(280px,100%),1fr))] gap-6">
           {facts.items.map((f) => (
             <div key={f.v} className={CARD}>
-              <span className="text-[40px] leading-[1.05] font-semibold tracking-[-0.035em]">{f.v}</span>
+              <span className="text-[40px] leading-[1.05] font-semibold tracking-[-0.035em]">
+                <CountUp value={f.v} />
+              </span>
               <span className="text-[15px] leading-[1.6] text-ink-400">{f.t}</span>
             </div>
           ))}
